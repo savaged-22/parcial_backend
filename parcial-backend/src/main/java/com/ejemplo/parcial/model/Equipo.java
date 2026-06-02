@@ -14,7 +14,7 @@ import org.hibernate.annotations.Filter;
 @Entity
 @Table(name = "Equipo")
 @Filter(name = "Equipo", condition = "equipo_id = :equipo_Id")
-public class Equipo extends Torneo {
+public class Equipo {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)

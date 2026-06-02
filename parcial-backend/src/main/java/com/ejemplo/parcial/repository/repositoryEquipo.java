@@ -8,6 +8,5 @@ import com.ejemplo.parcial.model.Equipo;
 
 @Repository
 public interface repositoryEquipo extends JpaRepository<Equipo, UUID> {
-    // encontrar equipo x categoria
     public Iterable<Equipo> findByCategoria(String cat);
 }
