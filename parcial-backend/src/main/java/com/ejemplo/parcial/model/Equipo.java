@@ -13,7 +13,6 @@ import org.hibernate.annotations.Filter;
 @NoArgsConstructor
 @Entity
 @Table(name = "Equipo")
-@Filter(name = "Equipo", condition = "equipo_id = :equipo_Id")
 public class Equipo {
 
     @Id
@@ -29,7 +28,7 @@ public class Equipo {
     @Column(nullable = false)
     private String categoria;
 
-    @Column(nullable = false)
+    @Column(name = "torneo_id", insertable = false, updatable = false)
     private UUID torneo_id;
 
    

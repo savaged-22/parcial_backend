@@ -14,7 +14,6 @@ import org.hibernate.annotations.Filter;
 @NoArgsConstructor
 @Entity
 @Table(name = "Torneo")
-@Filter(name = "Torneo", condition = "torneo_id = :torneo_Id")
 public class Torneo {
 
     @Id
@@ -34,7 +33,7 @@ public class Torneo {
     private String ciudad;
 
     @OneToMany(fetch = FetchType.LAZY)
-    @JoinColumn(name = "equipo_id", nullable = false)
+    @JoinColumn(name = "torneo_id")
     private List<Equipo> equipos_list;
     
     
